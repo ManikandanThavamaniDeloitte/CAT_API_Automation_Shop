@@ -1,0 +1,15 @@
+{
+  "id": "auto-generated-env",
+  "name": "NewmanAutoTokenEnv",
+  "values": [
+    {
+      "key": "PriceInventoryShop_API_Token",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjM3IiwicGkuYXRtIjoiNSJ9.eyJzY29wZSI6W10sImF1dGhvcml6YXRpb25fZGV0YWlscyI6W10sImNsaWVudF9pZCI6IkNBVC1SREVfY2NfY2xpZW50IiwiaXNzIjoiaHR0cHM6Ly9mZWRsb2dpbnFhLmNhdC5jb20iLCJhdWQiOiJiYXNpYyIsImV4cCI6MTc1NTU5OTY5OH0.rfV0ny_RCRjcMfCgq7w3T0CZosGzrNf6l-fGDq4xLX6FREsOrFczKY3P6ulCfZ48fx4kl0fEB-MqtVUkm45eMpZGeCjUPAo2OyzEEnsKjwzp5YuPBmEWjLUHN2LJznssO8D9mLem1nkc5CNNNpzDKayVAxNWm0kK-K6VhM2KjOnNemg_kkWyNB_P2xFH04xp9ckvS1bpyluaIaFiypF4QHZa_IOf8lyS6OiwrJYjTje0fA5OrlC2IJqNwLkSXgUXcL3FYpgWJA1h15CgHzxGsBGQ0Vy4gyEr1Dxvn5gaSBPZEako675qMUuGBUUdHNcAB0LjEQig3S6aZIpJjxWYgA",
+      "enabled": true
+    }
+  ],
+  "timestamp": 1755596098955,
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2025-08-19T09:34:58.955Z",
+  "_postman_exported_using": "PostmanTokenScript"
+}
